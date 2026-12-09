@@ -1,20 +1,20 @@
 {
-  "name": "flask_openapi3",
-  "package": "flask-openapi3",
-  "version": "1.0.0",
-  "title": "مكتبة flask_openapi3 — مكتبة flask_openapi3 للغة APL للغة APL",
-  "description": "مكتبة flask_openapi3 للغة APL. كلمات عربية للغة APL تلف حزمة flask_openapi3.",
-  "entry": "flask_openapi3_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "flask-openapi3"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "flask_openapi3"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-flask_openapi3"
+ "name": "flask_openapi3",
+ "package": "flask-openapi3",
+ "version": "1.0.0",
+ "title": "مكتبة flask_openapi3 للغة APL",
+ "description": "مكتبة flask_openapi3 للغة APL. كلمات عربية للغة APL تلف حزمة flask_openapi3.",
+ "entry": "flask_openapi3_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "flask-openapi3"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "flask_openapi3"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-flask_openapi3"
 }
