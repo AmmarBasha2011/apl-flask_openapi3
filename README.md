@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة flask_openapi3 للغة APL
 
 مكتبة flask_openapi3 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `flask_openapi3`.
